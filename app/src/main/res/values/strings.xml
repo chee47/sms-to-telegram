@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+
+    <!-- Основной экран -->
+    <string name="forwarding_label">Пересылка SMS</string>
+    <string name="btn_grant_permission">Разрешить доступ к SMS</string>
+
+    <!-- Статусы -->
+    <string name="status_no_permission">⚠️ Нет разрешения на получение SMS. Нажмите кнопку ниже.</string>
+    <string name="status_not_configured">⚙️ Не настроено — введите токен бота и Chat ID</string>
+    <string name="status_active">✅ Активно — входящие SMS пересылаются в Telegram</string>
+    <string name="status_disabled">Пересылка отключена</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки Telegram</string>
+    <string name="hint_bot_token">Токен бота (от @BotFather)</string>
+    <string name="hint_chat_id">Chat ID (куда пересылать)</string>
+    <string name="btn_save">Сохранить настройки</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="fill_all_fields">Заполните все поля</string>
+
+    <!-- Тест -->
+    <string name="test_title">Проверка подключения</string>
+    <string name="btn_test_connection">Отправить тестовое сообщение</string>
+    <string name="testing_connection">Проверяем соединение…</string>
+    <string name="test_success">✅ Успешно! Проверьте Telegram</string>
+    <string name="test_failed">❌ Ошибка. Проверьте токен и Chat ID</string>
+    <string name="test_message_text">✅ Подключение работает!\n\nSMS Forwarder готов пересылать сообщения.</string>
+
+    <!-- Разрешения -->
+    <string name="permissions_granted">Разрешения получены</string>
+    <string name="sms_permission_required">Доступ к SMS обязателен для работы приложения</string>
+    <string name="configure_settings_first">Сначала введите токен бота и Chat ID, затем сохраните</string>
+
+    <!-- Инструкция -->
+    <string name="instructions_title">Как настроить</string>
+    <string name="instructions_text">1. Откройте @BotFather в Telegram → /newbot\n
+2. Скопируйте токен вида: 1234567890:ABCdef…\n
+3. Напишите своему боту любое сообщение\n
+4. Узнайте свой Chat ID через бота @userinfobot\n
+5. Введите токен и Chat ID выше → «Сохранить»\n
+6. Нажмите «Отправить тестовое сообщение»\n
+7. Включите переключатель «Пересылка SMS»\n
+8. Разрешите доступ к SMS при запросе</string>
+
+    <!-- Шаблон сообщения в Telegram -->
+    <string name="telegram_message_template">📱 &lt;b&gt;Новое SMS&lt;/b&gt;\n\n👤 &lt;b&gt;Отправитель:&lt;/b&gt; %1$s\n\n💬 %2$s</string>
+    <string name="unknown_sender">Неизвестный</string>
+</resources>

@@ -1,0 +1,37 @@
+# Android generated
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle
+.gradle/
+build/
+
+# App build outputs
+app/build/
+app/release/
+
+# Keystore files — НИКОГДА не коммитить!
+*.jks
+*.keystore
+google-services.json
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+out/
+gen/
+
+# OS
+Thumbs.db
+.DS_Store
